@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark"><meta name="description" content="Plan Indian meals that use up vegetables before they spoil.">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml"><title>FridgeChef</title>
+</head>
+<body><header><h1>FridgeChef</h1><p class="soft">Cook what will spoil first.</p></header>
+<main><h2 style="margin-top:4px">In your kitchen</h2>
+  <div id="fridge"></div>
+  <div class="card"><label for="pick" style="margin-top:0">Add a vegetable</label><div class="row"><select id="pick" class="grow"></select><button id="add">Add</button></div>
+    <p class="row" style="margin-top:12px"><label class="button" for="photo">Use a photo</label><input id="photo" class="hidden" type="file" accept="image/*"><span class="soft small grow">The first time, this downloads a model of about 150 MB. Use Wi-Fi. Your photo stays on this phone.</span></p>
+    <p id="status" role="status"></p><div id="found"></div></div>
+  <h2>Plan</h2>
+  <div class="card"><div class="grid"><div><label for="days">Days</label><select id="days"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option></select></div><div><label for="perDay">Dishes a day</label><select id="perDay"><option>1</option><option>2</option></select></div><div><label for="maxMinutes">Time per dish</label><select id="maxMinutes"><option value="20">Up to 20 min</option><option value="30">Up to 30 min</option><option value="60">Any</option></select></div></div>
+    <details><summary>Allergies and foods to avoid</summary><div class="row" id="avoid"></div><p class="soft small">For a serious allergy, always check the label of every packet and spice mix yourself.</p></details></div>
+  <div id="plan"></div></main>
+<script type="module" src="/src/main.js"></script></body>
+</html>

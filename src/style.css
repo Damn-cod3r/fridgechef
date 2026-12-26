@@ -1,0 +1,7 @@
+@import './base.css';
+:root { --wide: 640px; --font: 'Nunito Sans'; --bg: #f3f6ec; --card: #fff; --ink: #1d2c18; --soft: #5a6b52; --line: #d8e0cc; --brand: #1f5b34; --on: #fff; --bad: #a8361c; --soon: #9a5a00; }
+@media (prefers-color-scheme: dark) { :root { --bg: #11180e; --card: #1b2517; --ink: #e8f0e0; --soft: #a6b69c; --line: #344129; --brand: #9bdc8c; --on: #11300f; --bad: #ff9c84; --soon: #f0bd5c; } }
+.item { display: grid; grid-template-columns: 1fr 84px 92px 44px; gap: 8px; align-items: end; border-bottom: 1px solid var(--line); padding: 10px 0; } .item label { font-size: .82rem; margin: 0 0 2px; font-weight: 400; color: var(--soft); } .item b { align-self: center; }
+@media (max-width: 420px) { .item { grid-template-columns: 1fr 1fr 44px; } .item b { grid-column: 1 / -1; } }
+.now { color: var(--bad); } .soon { color: var(--soon); }
+ol { padding-left: 20px; margin: 8px 0; } li { margin: 5px 0; }
